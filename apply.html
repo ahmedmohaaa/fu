@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="قدّم على وظيفة في الخليج الآن — شركة فيوتشر لإلحاق العمالة" />
+  <title>تقديم طلب وظيفة | شركة فيوتشر</title>
+  <link rel="icon" href="/vite.svg" type="image/svg+xml" />
+</head>
+<body>
+
+<div id="preloader"><div class="preloader-logo">فيو<span>تشر</span></div><div class="preloader-spinner"></div><div class="preloader-text">جارٍ التحميل...</div></div>
+
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span class="nav-logo-main">شركة <span>فيوتشر</span></span><span class="nav-logo-sub">ترخيص رقم 959 | إلحاق العمالة بالخارج</span></a>
+      <div class="nav-links">
+        <a href="index.html">الرئيسية</a><a href="jobs.html">الوظائف</a><a href="about.html">من نحن</a>
+        <a href="services.html">خدماتنا</a><a href="destinations.html">الوجهات</a><a href="faq.html">الأسئلة الشائعة</a><a href="contact.html">تواصل معنا</a>
+      </div>
+      <div class="nav-actions">
+        <button class="dark-toggle">🌙</button>
+        <a href="apply.html" class="btn btn-gold btn-sm">قدّم الآن</a>
+        <button class="hamburger" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+</nav>
+<nav class="mobile-nav">
+  <a href="index.html">🏠 الرئيسية</a><a href="jobs.html">💼 الوظائف</a><a href="about.html">🏢 من نحن</a>
+  <a href="services.html">⚙️ خدماتنا</a><a href="destinations.html">🌍 الوجهات</a><a href="faq.html">❓ الأسئلة الشائعة</a>
+  <a href="contact.html">📞 تواصل معنا</a><a href="apply.html" style="background:linear-gradient(135deg,#c9920a,#e0a820);color:#0a1628;border-color:transparent;font-weight:800;">🚀 قدّم الآن</a>
+</nav>
+
+<div class="apply-page">
+  <div class="container container-sm">
+    <!-- Header -->
+    <div style="text-align:center;padding-bottom:var(--sp-10)" data-aos="fade-down">
+      <div class="breadcrumb" style="justify-content:center;margin-bottom:var(--sp-4)"><a href="index.html">الرئيسية</a><span class="breadcrumb-sep">/</span><span>تقديم طلب</span></div>
+      <h1 style="font-size:clamp(var(--text-2xl),4vw,var(--text-4xl));font-weight:800;color:var(--color-text);margin-bottom:var(--sp-3)">قدّم طلبك للعمل في الخليج</h1>
+      <p style="color:var(--color-text-muted);font-size:var(--text-lg)">أكمل النموذج أدناه وسيتواصل معك مستشارونا خلال 24 ساعة</p>
+    </div>
+
+    <!-- Steps Indicator -->
+    <div class="steps-indicator" data-aos="fade-up">
+      <div class="step-item active">
+        <div class="step-num">1</div>
+        <div class="step-label">البيانات الشخصية</div>
+      </div>
+      <div class="step-gap"></div>
+      <div class="step-item">
+        <div class="step-num">2</div>
+        <div class="step-label">المؤهل والخبرة</div>
+      </div>
+      <div class="step-gap"></div>
+      <div class="step-item">
+        <div class="step-num">3</div>
+        <div class="step-label">المرفقات</div>
+      </div>
+    </div>
+
+    <!-- Form -->
+    <div class="form-card" data-aos="fade-up">
+      <form id="applyForm" action="https://formsubmit.co/ma2012924@gmail.com" method="POST" enctype="multipart/form-data">
+        <!-- FormSubmit Config -->
+        <input type="hidden" name="_subject" value="طلب وظيفة جديد — شركة فيوتشر" />
+        <input type="hidden" name="_template" value="box" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_next" value="" />
+
+        <!-- STEP 1: Personal Info -->
+        <div class="form-step active">
+          <h2 class="form-step-title">البيانات الشخصية</h2>
+          <p class="form-step-sub">أدخل بياناتك الشخصية الأساسية — جميع الحقول المُعلَّمة بـ * إلزامية</p>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="firstName">الاسم الأول <span class="required">*</span></label>
+              <input type="text" class="form-control" id="firstName" name="first_name" placeholder="محمد" required autocomplete="given-name" />
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="lastName">الاسم الأخير <span class="required">*</span></label>
+              <input type="text" class="form-control" id="lastName" name="last_name" placeholder="أحمد" required autocomplete="family-name" />
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">رقم الهاتف <span class="required">*</span></label>
+              <input type="tel" class="form-control" id="phone" name="phone" placeholder="01xxxxxxxxx" required autocomplete="tel" dir="ltr" />
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="age">السن <span class="required">*</span></label>
+              <input type="number" class="form-control" id="age" name="age" placeholder="25" min="18" max="60" required />
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">البريد الإلكتروني</label>
+              <input type="email" class="form-control" id="email" name="email" placeholder="example@email.com" autocomplete="email" dir="ltr" />
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="gender">الجنس <span class="required">*</span></label>
+              <select class="form-control" id="gender" name="gender" required>
+                <option value="">اختر...</option>
+                <option value="male">ذكر</option>
+                <option value="female">أنثى</option>
+              </select>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="maritalStatus">الحالة الاجتماعية</label>
+              <select class="form-control" id="maritalStatus" name="marital_status">
+                <option value="">اختر...</option>
+                <option value="single">أعزب/عزباء</option>
+                <option value="married">متزوج/متزوجة</option>
+                <option value="divorced">مطلق/مطلقة</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="governorate">المحافظة <span class="required">*</span></label>
+              <select class="form-control" id="governorate" name="governorate" required>
+                <option value="">اختر المحافظة</option>
+                <option value="cairo">القاهرة</option>
+                <option value="giza">الجيزة</option>
+                <option value="alexandria">الإسكندرية</option>
+                <option value="sharqia">الشرقية</option>
+                <option value="dakahlia">الدقهلية</option>
+                <option value="beheira">البحيرة</option>
+                <option value="minya">المنيا</option>
+                <option value="assiut">أسيوط</option>
+                <option value="sohag">سوهاج</option>
+                <option value="luxor">الأقصر</option>
+                <option value="aswan">أسوان</option>
+                <option value="other">أخرى</option>
+              </select>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group form-grid-full">
+              <label class="form-label" for="destCountry">الوجهة المفضلة <span class="required">*</span></label>
+              <select class="form-control" id="destCountry" name="destination_country" required>
+                <option value="">اختر الدولة</option>
+                <option value="sa">🇸🇦 المملكة العربية السعودية</option>
+                <option value="ae">🇦🇪 الإمارات العربية المتحدة</option>
+                <option value="kw">🇰🇼 الكويت</option>
+                <option value="om">🇴🇲 سلطنة عمان</option>
+                <option value="any">أي دولة (أفضّل الأنسب لي)</option>
+              </select>
+              <span class="form-error"></span>
+            </div>
+          </div>
+
+          <div class="form-nav">
+            <div></div>
+            <button type="button" class="btn btn-primary btn-next">التالي ←</button>
+          </div>
+        </div>
+
+        <!-- STEP 2: Qualifications -->
+        <div class="form-step">
+          <h2 class="form-step-title">المؤهل العلمي والخبرات</h2>
+          <p class="form-step-sub">أخبرنا عن مؤهلاتك وخبراتك المهنية</p>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label class="form-label" for="education">أعلى مؤهل دراسي <span class="required">*</span></label>
+              <select class="form-control" id="education" name="education_level" required>
+                <option value="">اختر...</option>
+                <option value="below_secondary">أقل من ثانوية</option>
+                <option value="secondary">ثانوية عامة / دبلوم</option>
+                <option value="bachelor">بكالوريوس</option>
+                <option value="master">ماجستير</option>
+                <option value="phd">دكتوراه</option>
+                <option value="vocational">دبلوم فني / تعليم مهني</option>
+              </select>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="specialty">التخصص <span class="required">*</span></label>
+              <select class="form-control" id="specialty" name="specialty" required>
+                <option value="">اختر التخصص</option>
+                <option value="medical">طبي / صيدلي / تمريض</option>
+                <option value="engineering">هندسة مدنية / كهربائية / ميكانيكية</option>
+                <option value="it">تقنية معلومات / برمجة</option>
+                <option value="accounting">محاسبة / مالية</option>
+                <option value="administrative">إدارة أعمال</option>
+                <option value="technical">فني / حرفي</option>
+                <option value="hospitality">ضيافة / فنادق / مطاعم</option>
+                <option value="education">تعليم / تدريس</option>
+                <option value="construction">بناء / إنشاءات</option>
+                <option value="other">تخصص آخر</option>
+              </select>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group form-grid-full">
+              <label class="form-label" for="currentJob">الوظيفة الحالية أو الأخيرة <span class="required">*</span></label>
+              <input type="text" class="form-control" id="currentJob" name="current_job" placeholder="مثال: ممرض في مستشفى..." required />
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="yearsExp">سنوات الخبرة <span class="required">*</span></label>
+              <select class="form-control" id="yearsExp" name="years_experience" required>
+                <option value="">اختر...</option>
+                <option value="0">حديث التخرج (بدون خبرة)</option>
+                <option value="1-2">1-2 سنة</option>
+                <option value="3-5">3-5 سنوات</option>
+                <option value="5-10">5-10 سنوات</option>
+                <option value="10+">أكثر من 10 سنوات</option>
+              </select>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="language">مستوى اللغة الإنجليزية</label>
+              <select class="form-control" id="language" name="english_level">
+                <option value="">اختر...</option>
+                <option value="none">لا أتكلم إنجليزي</option>
+                <option value="basic">مبتدئ</option>
+                <option value="intermediate">متوسط</option>
+                <option value="advanced">متقدم</option>
+                <option value="fluent">طلاقة تامة</option>
+              </select>
+            </div>
+            <div class="form-group form-grid-full">
+              <label class="form-label" for="prevAbroad">هل عملت في الخارج من قبل؟ <span class="required">*</span></label>
+              <select class="form-control" id="prevAbroad" name="previous_abroad" required>
+                <option value="">اختر...</option>
+                <option value="no">لا، هذه أول مرة</option>
+                <option value="yes_gulf">نعم، عملت في الخليج</option>
+                <option value="yes_other">نعم، عملت في دولة أخرى</option>
+              </select>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group form-grid-full">
+              <label class="form-label" for="skills">المهارات والشهادات الإضافية</label>
+              <textarea class="form-control" id="skills" name="skills" placeholder="مثال: شهادة IELTS، إجادة برنامج AutoCAD، رخصة قيادة..." rows="3"></textarea>
+            </div>
+            <div class="form-group form-grid-full">
+              <label class="form-label" for="notes">ملاحظات إضافية</label>
+              <textarea class="form-control" id="notes" name="notes" placeholder="أي معلومات إضافية تريد إخبارنا بها..." rows="3"></textarea>
+            </div>
+          </div>
+
+          <div class="form-nav">
+            <button type="button" class="btn btn-outline btn-prev">→ السابق</button>
+            <button type="button" class="btn btn-primary btn-next">التالي ←</button>
+          </div>
+        </div>
+
+        <!-- STEP 3: Attachments -->
+        <div class="form-step">
+          <h2 class="form-step-title">رفع المرفقات</h2>
+          <p class="form-step-sub">يرجى رفع الملفات المطلوبة (PDF أو صور JPG/PNG)</p>
+
+          <div style="display:flex;flex-direction:column;gap:var(--sp-6)">
+
+            <div class="form-group">
+              <label class="form-label">السيرة الذاتية (CV) <span class="required">*</span></label>
+              <div class="file-upload-area" id="cvUpload">
+                <input type="file" name="cv" accept=".pdf,.doc,.docx" style="display:none" id="cvInput" required />
+                <div class="file-upload-icon">📄</div>
+                <div class="file-upload-text">اسحب ملف السيرة الذاتية هنا أو انقر للاختيار</div>
+                <div class="file-upload-hint">PDF أو Word — الحجم الأقصى: 5 ميجابايت</div>
+              </div>
+              <div class="file-list" id="cvList"></div>
+              <span class="form-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">صورة الباسبور (جواز السفر) <span class="required">*</span></label>
+              <div class="file-upload-area" id="passportUpload">
+                <input type="file" name="passport" accept=".jpg,.jpeg,.png,.pdf" style="display:none" id="passportInput" required />
+                <div class="file-upload-icon">🛂</div>
+                <div class="file-upload-text">اسحب صورة جواز السفر هنا أو انقر للاختيار</div>
+                <div class="file-upload-hint">JPG أو PNG أو PDF — الحجم الأقصى: 5 ميجابايت</div>
+              </div>
+              <div class="file-list" id="passportList"></div>
+              <span class="form-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">الشهادات العلمية والمهنية</label>
+              <div class="file-upload-area" id="certsUpload">
+                <input type="file" name="certificates" accept=".jpg,.jpeg,.png,.pdf" multiple style="display:none" id="certsInput" />
+                <div class="file-upload-icon">🏆</div>
+                <div class="file-upload-text">ارفع شهاداتك العلمية والمهنية (اختياري)</div>
+                <div class="file-upload-hint">يمكن رفع أكثر من ملف — PDF أو صور</div>
+              </div>
+              <div class="file-list" id="certsList"></div>
+            </div>
+
+          </div>
+
+          <!-- Privacy Notice -->
+          <div style="background:var(--primary-50);border:1px solid var(--primary-100);border-radius:var(--radius-lg);padding:var(--sp-4);margin-top:var(--sp-6);font-size:var(--text-sm);color:var(--color-text-muted);line-height:var(--lh-relaxed)">
+            [data-theme="dark"] &darr;
+            <div style="display:flex;gap:var(--sp-3);align-items:flex-start">
+              <span style="color:var(--primary-500);flex-shrink:0;margin-top:2px">🔒</span>
+              <span>بياناتك في أمان تام. نحن لا نشاركها مع أي جهة خارج نطاق إجراءات التوظيف، وتُستخدم حصرياً للتواصل معك وتقديم خدماتنا.</span>
+            </div>
+          </div>
+
+          <div style="margin-top:var(--sp-5)">
+            <label style="display:flex;align-items:flex-start;gap:var(--sp-3);cursor:pointer">
+              <input type="checkbox" name="agree_terms" required style="margin-top:4px;width:18px;height:18px;flex-shrink:0" />
+              <span style="font-size:var(--text-sm);color:var(--color-text-muted)">أوافق على شروط وأحكام الخدمة وأقر بأن جميع المعلومات المدخلة صحيحة ودقيقة <span class="required">*</span></span>
+            </label>
+          </div>
+
+          <div class="form-nav">
+            <button type="button" class="btn btn-outline btn-prev">→ السابق</button>
+            <button type="submit" class="btn btn-gold btn-lg">إرسال الطلب 🚀</button>
+          </div>
+        </div>
+
+      </form>
+    </div>
+
+    <!-- Info Cards -->
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-4);margin-top:var(--sp-8)" class="apply-info-grid" data-aos="fade-up">
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:var(--sp-5);text-align:center">
+        <div style="font-size:2rem;margin-bottom:var(--sp-2)">⚡</div>
+        <div style="font-weight:700;margin-bottom:var(--sp-1)">رد سريع</div>
+        <div style="font-size:var(--text-sm);color:var(--color-text-muted)">نتواصل معك خلال 24 ساعة</div>
+      </div>
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:var(--sp-5);text-align:center">
+        <div style="font-size:2rem;margin-bottom:var(--sp-2)">🔒</div>
+        <div style="font-weight:700;margin-bottom:var(--sp-1)">بياناتك آمنة</div>
+        <div style="font-size:var(--text-sm);color:var(--color-text-muted)">حماية كاملة لمعلوماتك</div>
+      </div>
+      <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:var(--sp-5);text-align:center">
+        <div style="font-size:2rem;margin-bottom:var(--sp-2)">🆓</div>
+        <div style="font-weight:700;margin-bottom:var(--sp-1)">مجاناً تماماً</div>
+        <div style="font-size:var(--text-sm);color:var(--color-text-muted)">التسجيل والاستشارة مجاناً</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- SUCCESS OVERLAY -->
+<div class="success-overlay" id="successOverlay">
+  <div class="success-card">
+    <div class="success-icon">🎉</div>
+    <h3 class="success-title">تم إرسال طلبك بنجاح!</h3>
+    <p class="success-text">شكراً لك! استلمنا طلبك وسيتواصل معك أحد مستشارينا خلال 24 ساعة على رقم الهاتف الذي أدخلته.</p>
+    <a href="index.html" class="btn btn-primary btn-lg" style="width:100%;justify-content:center">العودة للرئيسية</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><span class="nav-logo-main">شركة <span>فيوتشر</span></span><div class="footer-tagline">شركة مرخصة رسمياً لإلحاق العمالة المصرية بالخارج.</div><span class="footer-license">🏅 ترخيص رسمي رقم 959</span></div>
+      <div><div class="footer-col-title">روابط سريعة</div><div class="footer-links"><a href="index.html">الرئيسية</a><a href="jobs.html">الوظائف</a><a href="about.html">من نحن</a><a href="services.html">خدماتنا</a><a href="destinations.html">الوجهات</a><a href="apply.html">تقديم طلب</a></div></div>
+      <div><div class="footer-col-title">الخدمات</div><div class="footer-links"><a href="services.html">استخراج تأشيرات</a><a href="services.html">ترجمة المستندات</a><a href="services.html">الفحص الطبي</a><a href="services.html">حجز الطيران</a><a href="faq.html">الأسئلة الشائعة</a></div></div>
+      <div><div class="footer-col-title">تواصل معنا</div><div class="footer-contact-item"><span class="footer-contact-icon">📍</span><span>58 شارع أبو المحاسن الشاذلي، المهندسين</span></div><div class="footer-contact-item"><span class="footer-contact-icon">📞</span><span>01154518125 | 01032681570</span></div><div class="footer-contact-item"><span class="footer-contact-icon">✉️</span><span>ma2012924@gmail.com</span></div></div>
+    </div>
+    <div class="footer-bottom"><div class="footer-copy">© 2024 شركة فيوتشر لإلحاق العمالة المصرية بالخارج.</div><div class="footer-bottom-links"><a href="faq.html">الأسئلة الشائعة</a><a href="contact.html">الدعم</a></div></div>
+  </div>
+</footer>
+
+<div class="whatsapp-float"><div class="whatsapp-tooltip">تواصل معنا على واتساب</div><a href="https://wa.me/201154518125" class="whatsapp-btn" target="_blank" rel="noopener" aria-label="واتساب">💬</a></div>
+
+<style>
+  @media (max-width:768px) { .apply-info-grid { grid-template-columns: 1fr !important; } }
+  [data-theme="dark"] .file-upload-area { background: var(--gray-700); border-color: var(--gray-600); }
+</style>
+<script type="module" src="/main.js"></script>
+<script>
+  // Wire file upload areas to their inputs
+  document.querySelectorAll('.file-upload-area').forEach(area => {
+    const input = area.querySelector('input[type="file"]');
+    if (input) {
+      area.addEventListener('click', e => { if (e.target !== input) input.click(); });
+    }
+  });
+
+  // Show success overlay if redirected with ?success=true
+  if (window.location.search.includes('success=true')) {
+    document.getElementById('successOverlay').classList.add('show');
+  }
+</script>
+</body>
+</html>
